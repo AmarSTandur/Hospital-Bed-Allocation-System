@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Bed Allocation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🏥 Hospital Bed Allocation System</h1>
+
+    <div class="container">
+
+        <div class="input-section">
+            <h2>Add Patient</h2>
+
+            <input type="text" id="name" placeholder="Patient Name">
+            <input type="number" id="age" placeholder="Age">
+            <input type="number" id="severity" placeholder="Severity (1-10)">
+            <button onclick="addPatient()">Add Patient</button>
+
+            <h2>Set Available Beds</h2>
+            <input type="number" id="beds" placeholder="Total Beds">
+            <button onclick="allocateBeds()">Allocate Beds</button>
+        </div>
+
+        <div class="output-section">
+            <h2>Allocated Patients</h2>
+            <ul id="allocatedList"></ul>
+
+            <h2>Waiting List</h2>
+            <ul id="waitingList"></ul>
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
