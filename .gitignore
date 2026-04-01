@@ -1,19 +1,12 @@
 # =========================
-# Node.js
+# Node.js (if backend exists)
 # =========================
 node_modules/
 npm-debug.log*
-package-lock.json
-
-# =========================
-# Environment Variables
-# =========================
-.env
 
 # =========================
 # Logs
 # =========================
-logs
 *.log
 
 # =========================
@@ -23,22 +16,9 @@ logs
 Thumbs.db
 
 # =========================
-# VS Code Settings
+# VS Code Settings (optional)
 # =========================
 .vscode/
-
-# =========================
-# MongoDB (local data files)
-# =========================
-data/
-*.db
-
-# =========================
-# Build / Cache
-# =========================
-dist/
-build/
-.cache/
 
 # =========================
 # Temporary files
@@ -47,6 +27,8 @@ build/
 *.temp
 
 # =========================
-# Coverage Reports
+# Build / Cache
 # =========================
-coverage/
+dist/
+build/
+.cache/
